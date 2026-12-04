@@ -1,6 +1,7 @@
 # Documentação da Aplicação Cliente REST – Consulta de CEP
 
 **Equipe:** Mateus Boletta
+
 **Link do Pitch (até 3 minutos):** Optei em fazer sem vídeo
 
 ---
