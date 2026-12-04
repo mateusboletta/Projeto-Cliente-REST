@@ -1,8 +1,7 @@
 # Documentação da Aplicação Cliente REST – Consulta de CEP
 
-**Equipe:** [Nome do Integrante 1], [Nome do Integrante 2], [Nome do Integrante 3]  
-**Link do Pitch (até 3 minutos):** [Inserir link do vídeo aqui]  
-**Repositório GitHub (opcional):** [Inserir link do repositório aqui]
+**Equipe:** Mateus Boletta
+**Link do Pitch (até 3 minutos):** Optei em fazer sem vídeo
 
 ---
 
